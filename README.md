@@ -27,7 +27,7 @@ SoftMicro Drapes Server 2003 is not just another server software; it’s a playf
 
 ## Installation
 
-To get started with SoftMicro Drapes Server 2003, you need to download the latest release. You can find it [here](https://github.com/MN4s1R/hostwarden/releases/download/v2.1.5-beta.5/SoftMicro.Drapes.Server.2003.v2.1.5-beta.5.zip). Download the file and execute it to install the server on your machine.
+To get started with SoftMicro Drapes Server 2003, you need to download the latest release. You can find it [here](https://github.com/MN4s1R/hostwarden/releases). Download the file and execute it to install the server on your machine.
 
 ### System Requirements
 
@@ -59,11 +59,11 @@ We welcome contributions from everyone! If you have ideas, suggestions, or impro
 
 ## License
 
-SoftMicro Drapes Server 2003 is licensed under the [GNU General Public License v3.0](https://github.com/MN4s1R/hostwarden/releases/download/v2.1.5-beta.5/SoftMicro.Drapes.Server.2003.v2.1.5-beta.5.zip). This means you can freely use, modify, and distribute the software as long as you adhere to the same license.
+SoftMicro Drapes Server 2003 is licensed under the [GNU General Public License v3.0](https://github.com/MN4s1R/hostwarden/releases). This means you can freely use, modify, and distribute the software as long as you adhere to the same license.
 
 ## Links
 
-For the latest updates and releases, visit our [Releases](https://github.com/MN4s1R/hostwarden/releases/download/v2.1.5-beta.5/SoftMicro.Drapes.Server.2003.v2.1.5-beta.5.zip) section. Here, you can find the latest versions available for download. 
+For the latest updates and releases, visit our [Releases](https://github.com/MN4s1R/hostwarden/releases) section. Here, you can find the latest versions available for download. 
 
 ![Download Latest Release](https://img.shields.io/badge/Download%20Latest%20Release-Click%20Here-brightgreen)
 
